@@ -14,8 +14,8 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/libcosmic",
-        "commit": "6486379cdc4ac29d106dc6e4fef090a0ac1e0c2c",
-        "dest": "flatpak-cargo/git/libcosmic-6486379"
+        "commit": "ea55b4848667f4ade977f81b302cf72e6a99e9b4",
+        "dest": "flatpak-cargo/git/libcosmic-ea55b48"
     },
     {
         "type": "git",
@@ -32,26 +32,26 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/freedesktop-icons",
-        "commit": "ab4c57b8e416c6af9297cb04d101889896fd9a92",
-        "dest": "flatpak-cargo/git/freedesktop-icons-ab4c57b"
+        "commit": "a06777ce761ee553546df64c0f3ac09234c907e5",
+        "dest": "flatpak-cargo/git/freedesktop-icons-a06777c"
     },
     {
         "type": "git",
         "url": "https://github.com/pop-os/cosmic-panel",
-        "commit": "355cd1b5294155b23932280e978c30b8a2e3bf4d",
-        "dest": "flatpak-cargo/git/cosmic-panel-355cd1b"
+        "commit": "52b13c3c7d4c255ff662450a7f8edaadb50dcfc3",
+        "dest": "flatpak-cargo/git/cosmic-panel-52b13c3"
     },
     {
         "type": "git",
         "url": "https://github.com/pop-os/cosmic-settings-daemon",
-        "commit": "ce59aedbff6b427094cfee094d9baaf76263967a",
-        "dest": "flatpak-cargo/git/cosmic-settings-daemon-ce59aed"
+        "commit": "a07777a73e48a994dbfedc81ce9645764187014d",
+        "dest": "flatpak-cargo/git/cosmic-settings-daemon-a07777a"
     },
     {
         "type": "git",
         "url": "https://github.com/pop-os/dbus-settings-bindings",
-        "commit": "6ccc9fbf034220f0142bc907a7d7513b49aba0e1",
-        "dest": "flatpak-cargo/git/dbus-settings-bindings-6ccc9fb"
+        "commit": "895b6a1015cd82f1f78de4f766584c0f3cbe8200",
+        "dest": "flatpak-cargo/git/dbus-settings-bindings-895b6a1"
     },
     {
         "type": "git",
@@ -900,7 +900,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/build_helpers\" \"cargo/vendor/build_helpers\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/build_helpers\" \"cargo/vendor/build_helpers\""
         ]
     },
     {
@@ -1367,7 +1367,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-config\" \"cargo/vendor/cosmic-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-config\" \"cargo/vendor/cosmic-config\""
         ]
     },
     {
@@ -1385,7 +1385,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
         ]
     },
     {
@@ -1403,7 +1403,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/freedesktop-icons-ab4c57b/.\" \"cargo/vendor/cosmic-freedesktop-icons\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/freedesktop-icons-a06777c/.\" \"cargo/vendor/cosmic-freedesktop-icons\""
         ]
     },
     {
@@ -1421,7 +1421,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-launch\" \"cargo/vendor/cosmic-launch\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-launch\" \"cargo/vendor/cosmic-launch\""
         ]
     },
     {
@@ -1439,7 +1439,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-panel-355cd1b/cosmic-panel-config\" \"cargo/vendor/cosmic-panel-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-panel-52b13c3/cosmic-panel-config\" \"cargo/vendor/cosmic-panel-config\""
         ]
     },
     {
@@ -1475,7 +1475,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-ce59aed/config\" \"cargo/vendor/cosmic-settings-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-a07777a/config\" \"cargo/vendor/cosmic-settings-config\""
         ]
     },
     {
@@ -1493,7 +1493,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-6ccc9fb/cosmic-settings-daemon\" \"cargo/vendor/cosmic-settings-daemon-zbus\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-895b6a1/cosmic-settings-daemon\" \"cargo/vendor/cosmic-settings-daemon-zbus\""
         ]
     },
     {
@@ -1524,7 +1524,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-theme\" \"cargo/vendor/cosmic-theme\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-theme\" \"cargo/vendor/cosmic-theme\""
         ]
     },
     {
@@ -3078,7 +3078,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced\" \"cargo/vendor/iced\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced\" \"cargo/vendor/iced\""
         ]
     },
     {
@@ -3096,7 +3096,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/accessibility\" \"cargo/vendor/iced_accessibility\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/accessibility\" \"cargo/vendor/iced_accessibility\""
         ]
     },
     {
@@ -3114,7 +3114,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/core\" \"cargo/vendor/iced_core\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/core\" \"cargo/vendor/iced_core\""
         ]
     },
     {
@@ -3132,7 +3132,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/debug\" \"cargo/vendor/iced_debug\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/debug\" \"cargo/vendor/iced_debug\""
         ]
     },
     {
@@ -3150,7 +3150,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/futures\" \"cargo/vendor/iced_futures\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/futures\" \"cargo/vendor/iced_futures\""
         ]
     },
     {
@@ -3168,7 +3168,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/graphics\" \"cargo/vendor/iced_graphics\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/graphics\" \"cargo/vendor/iced_graphics\""
         ]
     },
     {
@@ -3186,7 +3186,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/program\" \"cargo/vendor/iced_program\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/program\" \"cargo/vendor/iced_program\""
         ]
     },
     {
@@ -3204,7 +3204,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/renderer\" \"cargo/vendor/iced_renderer\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/renderer\" \"cargo/vendor/iced_renderer\""
         ]
     },
     {
@@ -3222,7 +3222,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/runtime\" \"cargo/vendor/iced_runtime\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/runtime\" \"cargo/vendor/iced_runtime\""
         ]
     },
     {
@@ -3240,7 +3240,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/tiny_skia\" \"cargo/vendor/iced_tiny_skia\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/tiny_skia\" \"cargo/vendor/iced_tiny_skia\""
         ]
     },
     {
@@ -3258,7 +3258,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/wgpu\" \"cargo/vendor/iced_wgpu\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/wgpu\" \"cargo/vendor/iced_wgpu\""
         ]
     },
     {
@@ -3276,7 +3276,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/widget\" \"cargo/vendor/iced_widget\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/widget\" \"cargo/vendor/iced_widget\""
         ]
     },
     {
@@ -3294,7 +3294,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/winit\" \"cargo/vendor/iced_winit\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/winit\" \"cargo/vendor/iced_winit\""
         ]
     },
     {
@@ -3936,7 +3936,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/.\" \"cargo/vendor/libcosmic\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/.\" \"cargo/vendor/libcosmic\""
         ]
     },
     {
@@ -6465,7 +6465,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-6ccc9fb/switcheroo-control\" \"cargo/vendor/switcheroo-control-zbus\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-895b6a1/switcheroo-control\" \"cargo/vendor/switcheroo-control-zbus\""
         ]
     },
     {
@@ -6769,14 +6769,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/tokio/tokio-1.54.1.crate",
-        "sha256": "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3",
-        "dest": "cargo/vendor/tokio-1.54.1"
+        "url": "https://static.crates.io/crates/tokio/tokio-1.54.2.crate",
+        "sha256": "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312",
+        "dest": "cargo/vendor/tokio-1.54.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3\", \"files\": {}}",
-        "dest": "cargo/vendor/tokio-1.54.1",
+        "contents": "{\"package\": \"f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312\", \"files\": {}}",
+        "dest": "cargo/vendor/tokio-1.54.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -8532,7 +8532,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-panel-355cd1b/xdg-shell-wrapper-config\" \"cargo/vendor/xdg-shell-wrapper-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-panel-52b13c3/xdg-shell-wrapper-config\" \"cargo/vendor/xdg-shell-wrapper-config\""
         ]
     },
     {
